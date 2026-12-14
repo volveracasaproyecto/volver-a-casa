@@ -1,0 +1,46 @@
+/* Volver a Casa — design tokens (from the design system's tokens.json) */
+:root {
+  /* Brand colors */
+  --verde-hogar: #2e6d4b;
+  --verde-profundo: #1f4d35;
+  --verde-claro: #b8d7c1;
+  --rojo-casa: #f2401e;
+  --crema: #f4ebdd;
+  --hueso: #e8e6e0;
+  --tinta: #1f201e;
+  --amarillo-flor: #e9b949; /* used only in the illustrations */
+
+  /* Semantic (crema theme) */
+  --fondo: var(--crema);
+  --fondo-alterno: #eadfcb;
+  --texto: var(--tinta);
+  --texto-suave: #4a4a44;
+  --marca: var(--verde-hogar);
+  --acento: var(--rojo-casa);
+  --borde: #d9ccb6;
+
+  /* Semantic (verde theme) */
+  --texto-suave-verde: #dce9df;
+  --borde-verde: #4c8566;
+
+  /* Type */
+  --font-display: "Bricolage Grotesque", "Arial Black", system-ui, sans-serif;
+  --font-texto: "DM Sans", Arial, system-ui, sans-serif;
+  --font-mano: "Caveat", "Bradley Hand", cursive;
+
+  /* Spacing */
+  --espacio-1: 4px;
+  --espacio-2: 8px;
+  --espacio-3: 16px;
+  --espacio-4: 24px;
+  --espacio-5: 40px;
+  --espacio-6: 64px;
+
+  /* Radius */
+  --radio-sm: 6px;
+  --radio-md: 12px;
+  --radio-lg: 24px;
+  --radio-pill: 999px;
+
+  --contenedor: 1200px;
+}
