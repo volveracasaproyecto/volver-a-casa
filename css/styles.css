@@ -93,7 +93,8 @@ img { max-width: 100%; }
 .progress-card { flex: 1 1 340px; gap: 16px; box-shadow: 0 24px 60px rgba(15,40,28,.35); }
 .progress-bar { height: 14px; background: var(--fondo-alterno); border-radius: var(--radio-pill); overflow: hidden; }
 .progress-bar__fill { height: 100%; background: var(--rojo-casa); border-radius: var(--radio-pill); }
-.progress-meta { display: flex; justify-content: space-between; gap: 12px; }
+.progress-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
+.progress-meta span { white-space: nowrap; }
 
 /* ---------- Marquee ---------- */
 .ticker { background: var(--verde-profundo); color: var(--texto-suave-verde); overflow: hidden; padding: 16px 0; }
